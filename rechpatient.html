@@ -1,0 +1,148 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient</title>
+    <link rel="stylesheet" href="rechpatient.css">
+</head>
+<body>
+    <div class="ligne-verticale"></div>
+    <div class="container-Bar">
+        <div class="sp"><span class="sp1">Ryvix</span><Span class="sp2">Lab</Span></div>
+        <div class="tite">Découvrir</div>
+        <div>
+            <a href="acceuil.html"><div class="mini-Conselect">
+                <div><img class="ico" src="imageHome.png" alt=""></div>
+                <div class="text-mini">Acceuil</div>
+            </div></a>
+            <a href="resultat.Html"><div class="mini-Con">
+                <div><img class="ico" src="search.png" alt=""></div>
+                <div class="text-mini">Recherche</div>
+            </div></a>
+            <a href="rapport.html"><div class="mini-Con">
+                <div><img class="ico" src="rapport (1).png" alt=""></div>
+                <div class="text-mini">Rapport</div>
+            </div></a>
+            <a href="Tableau.html"><div class="mini-Con">
+                <div><img class="ico" src="statisctics.png" alt=""></div>
+                <div class="text-mini">Tableau de bord</div>
+            </div></a>
+        </div>
+        <div class="tite">Autres</div>
+        <a href="paramettre.html"><div class="mini-Con">
+            <div><img class="ico" src="Paramettre.png" alt=""></div>
+            <div class="text-mini">Paramettre App</div>
+        </div></a>
+        <div class="cont-bas">
+            <div class="mini-Con">
+                <div><img class="ico" src="user.png" alt=""></div>
+                <div id="Utilisateur-conect" class="text-mini">Adema</div>
+            </div>
+            <a href="index.html"><div class="mini-Con">
+                <div><img class="ico" src="turn-off.png" alt=""></div>
+                <div class="text-mini">Deconnexion</div>
+            </div></a>
+        </div>
+    </div>
+    <div class="dvAnle">
+        <div class="barre">
+            <div class="textBarre1">Recherche</div>
+            <a href="resultat.html"><div class="textBarre">Resultat</div></a>
+        </div>
+    </div>
+   <div class="GrandTitre">
+        <div class="Titre-Form">Patient</div>
+   </div>
+
+<div class="container">
+        <h3>Recherche</h3>
+        <div class="con-filtre">
+            <div class="container-rech">
+                <span class="icon-rech">🔍</span>
+                <input type="text" placeholder="Entrer le code ou le nom du patie..." class="inp-rech">
+            </div>
+            <button class="btn-filtrer">
+                <span class="icone">▼</span> Filtrer
+            </button>
+        </div>
+        <div class="Container-info">
+                <div class="flexpatient">
+                    <span class="sp-titre">Nom complet</span>
+                    <div><input id="id-Nom" type="text" class="inp-nom"></div>
+                </div>
+                <div class="flexpatient">
+                    <span class="sp-titre">Adresse</span>
+                    <div><input id="id-Nom" type="text" class="inp-nom"></div>
+                </div>
+        </div>
+        <hr>
+        <div class="container-bas">
+            <div class="container-liste-analyse">
+                <h4>Resultat des analyses</h4>
+                <div class="conteneur-tableau">
+                    <table class="tableau-analyses">
+                    <thead>
+                        <tr>
+                            <th>Code</th>
+                            <th>Liste de patient</th>
+                            <th>Date de N</th>
+                            <th>Lieu de N</th>
+                            <th>Adresse</th>
+                            <th>Sexe</th>
+                            <th>Option</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>jr-1</td>
+                            <td>Jean ronel Saint fort</td>
+                            <td>07/04/2000</td>
+                            <td>Hinche</td>
+                            <td>#2 rue lwen</td>
+                            <td>Hinche</td>
+                            <td><img class="img-option" src="image plus option.png" alt=""></td>
+                        </tr>
+                        <tr>
+                            <td>jr-1</td>
+                            <td>Jean ronel Saint fort</td>
+                            <td>07/04/2000</td>
+                            <td>Hinche</td>
+                            <td>#2 rue lwen</td>
+                            <td>Hinche</td>
+                            <td><img class="img-option" src="image plus option.png" alt=""></td>
+                        </tr>
+                        <tr>
+                            <td>jr-1</td>
+                            <td>Jean ronel Saint fort</td>
+                            <td>07/04/2000</td>
+                            <td>Hinche</td>
+                            <td>#2 rue lwen</td>
+                            <td>Hinche</td>
+                            <td><img class="img-option" src="image plus option.png" alt=""></td>
+                        </tr>
+                        <tr>
+                            <td>jr-1</td>
+                            <td>Jean ronel Saint fort</td>
+                            <td>07/04/2000</td>
+                            <td>Hinche</td>
+                            <td>#2 rue lwen</td>
+                            <td>Hinche</td>
+                            <td><img class="img-option" src="image plus option.png" alt=""></td>
+                        </tr>
+                    </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+                
+   </div>
+
+<div class="message-overlay" id="alertBox">
+  <div class="message-box">
+    <img src="https://cdn-icons-png.flaticon.com/512/5959/5959627.png" alt="Attention" class="icon">
+    <p>Pour une expérience optimale, veuillez utiliser un appareil doté d'un écran plus large.</p>
+    <button>OK</button>
+  </div>
+</div>
+</body>
+</html>

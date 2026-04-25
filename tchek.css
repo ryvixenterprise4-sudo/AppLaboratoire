@@ -1,0 +1,58 @@
+/* --- Styles de base pour la page --- */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* --- Style du conteneur --- */
+.image-hover-container {
+    position: relative; /* Obligatoire pour positionner le texte par rapport à la div */
+    width: 100%;
+    max-width: 600px;
+    height: 400px;
+    border-radius: 15px; /* Coins arrondis pour l'esthétique */
+    overflow: hidden; /* Important pour éviter que le flou ne dépasse des coins */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    cursor: pointer; /* Change le curseur en main dès qu'on survole la div */
+}
+
+/* --- Style de l'image de base --- */
+.hover-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Permet à l'image de remplir la div sans être déformée */
+    transition: filter 0.5s ease; /* Crée une animation douce pour le flou */
+}
+
+/* --- Effet de flou au survol de la DIV --- */
+.image-hover-container:hover .hover-image {
+    filter: blur(8px); /* Applique le flou (ajuste la valeur si besoin) */
+}
+
+/* --- Style du texte centré --- */
+.centered-text {
+    position: absolute; /* Positionne le texte par-dessus l'image */
+    top: 50%; /* Le place à 50% du haut du conteneur */
+    left: 50%; /* Le place à 50% de la gauche */
+    transform: translate(-50%, -50%); /* Le recentre parfaitement par rapport à son propre centre */
+    text-align: center;
+    color: white; /* Couleur du texte en blanc */
+    width: 90%; /* Pour éviter que le texte ne touche les bords sur mobile */
+}
+
+/* --- Styles optionnels pour embellir le texte --- */
+.centered-text h2 {
+    margin: 0 0 10px 0;
+    font-size: 32px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5); /* Ajoute une ombre pour une meilleure lisibilité */
+}
+
+.centered-text p {
+    margin: 0;
+    font-size: 18px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}

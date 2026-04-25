@@ -1,0 +1,232 @@
+:root {
+  /* Définition des couleurs */
+  --couleur-text: #25C0B8;
+  --couleur-bouton: #27C441;
+  --couleur-Back: #dddddd;
+  --fond-page: #ffffff;
+  --fond-barre: #f7f7f7;
+}
+body{
+    padding-left: 200px;
+    background-color: #ffffff;
+}
+
+a{
+    text-decoration: none;color: black;
+}
+.ligne-verticale {
+  border-left: 1px solid var(--couleur-Back);
+  height: 100%;
+  margin: 0 10px;
+  position: fixed;
+  left: 180;
+  top: 0;
+}
+.container-Bar{
+    position: fixed;
+    left: 5;
+}
+.sp{
+    margin-bottom: 25px;
+}
+.sp1{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+    color:#27C441;
+    font-size:16px;
+}
+.sp2{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+    color: black;
+    font-size:16px;
+}
+.tite{
+    font-size: 15px;
+    font-weight:bold;
+    margin: 10px 0px;
+}
+.mini-Conselect{
+    border-radius: 5px;
+    height: 30px;
+    width: 160px;
+    display: flex;
+    align-items: center;
+    margin: 10px 0px;
+    background-color:var(--couleur-Back);
+}
+.mini-conselect:hover{
+    cursor: pointer;
+    transition: 0.2s;
+}
+.mini-con{
+    border-radius: 5px;
+    height: 30px;
+    width: 160px;
+    display: flex;
+    align-items: center;
+    margin: 10px 0px;
+}
+.mini-con:hover{
+    cursor: pointer;
+    transition: 0.2s;
+    background-color: #f7f7f7;
+}
+.mini-con:active{
+    background-color:#D2D2D2;
+}
+.ico{
+    width: 25px;
+    margin: 0px 8px;
+}
+.text-mini{
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 15px;
+}
+.cont-bas{
+    position: fixed;
+    bottom: 0;
+}
+.grandTitre{
+    height: 100px;
+    display: flex;
+    align-items: center;
+    position: absolute;
+}
+.Titre-Form{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 26px;
+    letter-spacing: 1px;
+    font-weight:bolder;
+    margin: 10px 0px;
+    color: var(--couleur-text);
+}
+
+/* --- Style du conteneur --- */
+.image-hover-container {
+    position: relative; /* Obligatoire pour positionner le texte par rapport à la div */
+    width: 280px;
+    height: 150px;
+    max-width: 400px;
+    border-radius: 15px; /* Coins arrondis pour l'esthétique */
+    overflow: hidden; /* Important pour éviter que le flou ne dépasse des coins */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    cursor: pointer; /* Change le curseur en main dès qu'on survole la div */
+}
+
+/* --- Style de l'image de base --- */
+.hover-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Permet à l'image de remplir la div sans être déformée */
+    transition: filter 0.5s ease; /* Crée une animation douce pour le flou */
+}
+
+/* --- Effet de flou au survol de la DIV --- */
+.image-hover-container:hover .hover-image {
+    filter: blur(8px); /* Applique le flou (ajuste la valeur si besoin) */
+}
+
+/* --- Style du texte centré --- */
+.centered-text {
+    position: absolute; /* Positionne le texte par-dessus l'image */
+    top: 50%; /* Le place à 50% du haut du conteneur */
+    left: 50%; /* Le place à 50% de la gauche */
+    transform: translate(-50%, -50%); /* Le recentre parfaitement par rapport à son propre centre */
+    text-align: center;
+    color: white; /* Couleur du texte en blanc */
+    width: 90%; /* Pour éviter que le texte ne touche les bords sur mobile */
+}
+
+/* --- Styles optionnels pour embellir le texte --- */
+.centered-text h2 {
+    margin: 0 0 10px 0;
+    font-size: 32px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5); /* Ajoute une ombre pour une meilleure lisibilité */
+}
+
+.centered-text p {
+    margin: 0;
+    font-size: 18px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+.container{
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+.container-acc{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+.message-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Fond semi-transparent */
+  background-color: rgba(0, 0, 0, 0.4);
+  /* L'effet de flou (Blur) */
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px); /* Compatibilité Safari */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.message-box {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  max-width: 350px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  font-family: sans-serif;
+}
+
+.icon {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 30px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+.message-overlay {
+  display: none;
+}
+
+
+/* Style pour les tablettes  */
+@media screen and (max-width: 1024px) {
+  
+  body { /* Une couleur de fond différente pour tester */
+    font-size: 18px;           /* On agrandit un peu le texte pour le tactile */
+  }
+.message-overlay {
+    display: flex; 
+  }
+  .container {
+    display: none;
+  }
+}
+
+
